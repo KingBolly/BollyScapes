@@ -46,10 +46,10 @@ function Navbar({dark, onToggle}) {
 
       </div>
       {menu && (
-            <ul className="flex flex-col gap-2 border-t pt-2 md:hidden">
+            <ul className="flex flex-col gap-5 py-5 border-t pt-2 md:hidden">
             {navLinks.map((link) => (
               <li key={link.href}>
-                <a onClick={() => SetMenu(false)} className="block hover:text-white font-semibold text-[#1769AA] px-3 py-2 rounded-lg text-center" href={link.href}>{link.name}</a>
+                <a onClick={() => SetMenu(false)} className="block hover:text-white font-semibold text-[#1769AA] px-3 rounded-lg text-center" href={link.href}>{link.name}</a>
               </li>
             ))}
             <a className="flex justify-center" onClick={() => SetMenu(false)}><ThemeToggle onToggle={onToggle} dark={dark}/></a>
