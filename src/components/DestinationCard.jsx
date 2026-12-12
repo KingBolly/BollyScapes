@@ -2,7 +2,7 @@ function Card({ src, name, country, category, description, entranceFee, viewDeta
   return (
     <article className="bg-white dark:bg-[#192B40] group border-2 w-[300px] md:w-[320px] h-[400px] transition duration-200 shadow-md hover:shadow-3xl rounded-lg overflow-hidden">
       <img src={src} alt={name} className="group-hover:scale-110 transition duration-200 object-cover w-full h-[35%]" />
-      <div className="text-lg p-3 dark:text-[#F4F4F0]">
+      <div className="p-3 dark:text-[#F4F4F0]">
         <h3 className="text-2xl text-[#17324D] dark:text-[#F4F4F0] mb-2 font-bold">{name}</h3>
         <p className="flex items-center gap-3">
           <svg
@@ -30,7 +30,7 @@ function Card({ src, name, country, category, description, entranceFee, viewDeta
           </svg>
           {category}
         </p>
-        <p className="flex items-center gap-2 bg-blue-100 mt-5 dark:bg-[#1769AA] text-[#17324D] dark:text-[#F4F4F0] font-semibold p-2 rounded-md">
+        <p className="flex items-center gap-2 bg-blue-100 mt-4 dark:bg-[#1769AA] text-[#17324D] dark:text-[#F4F4F0] font-semibold p-2 rounded-md">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="18"
@@ -43,7 +43,7 @@ function Card({ src, name, country, category, description, entranceFee, viewDeta
           </svg>
           {entranceFee}
         </p>
-        <button onClick={viewDetails} className="mt-6 bg-[#1769AA] w-full text-white px-5 py-2 rounded-lg hover:bg-[#12558A]">View Details &rarr;</button>
+        <button onClick={viewDetails} className="mt-5 bg-[#1769AA] w-full text-white px-5 py-2 rounded-lg hover:bg-[#12558A]">View Details &rarr;</button>
       </div>
     </article>
   );
