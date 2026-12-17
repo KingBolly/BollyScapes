@@ -1,6 +1,6 @@
 function Card({ src, name, country, category, description, entranceFee, viewDetails}) {
   return (
-    <article className="bg-white dark:bg-[#192B40] group border-2 w-[300px] md:w-[320px] h-[400px] transition duration-200 shadow-md hover:shadow-3xl rounded-lg overflow-hidden">
+    <article className="bg-white dark:bg-[#192B40] group border-2 w-[300px] md:w-[320px] h-[360px] transition duration-200 shadow-md hover:shadow-3xl rounded-lg overflow-hidden">
       <img src={src} alt={name} className="group-hover:scale-110 transition duration-200 object-cover w-full h-[35%]" />
       <div className="p-3 dark:text-[#F4F4F0]">
         <h3 className="text-2xl text-[#17324D] dark:text-[#F4F4F0] mb-2 font-bold">{name}</h3>

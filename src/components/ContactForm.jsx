@@ -116,7 +116,7 @@ function ContactForm({ selectedDestination }) {
   const errorClass = "text-red-500 text-sm mt-1";
 
   const labelClass =
-    "text-[#17324D] dark:text-[#F4F4F0] font-semibold text-lg mb-1";
+    "text-[#17324D] dark:text-[#F4F4F0] font-semibold md:text-lg mb-1";
 
   return (
     <section className="bg-[#F0F8FF] dark:bg-[#101B2B] py-12 px-4" id="contact">
@@ -125,8 +125,8 @@ function ContactForm({ selectedDestination }) {
           <div className="flex flex-row justify-center gap-2">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              width="80"
-              height="80"
+              width="60"
+              height="60"
               fill="currentColor"
               className="bi bi-envelope text-[#1769AA] dark:text-white"
               viewBox="0 0 16 16"
@@ -197,7 +197,7 @@ function ContactForm({ selectedDestination }) {
             onSubmit={handleSubmit}
             className="bg-white dark:bg-[#142338] w-full max-w-3xl mx-auto py-8 px-6 shadow-md rounded-lg"
           >
-            <fieldset className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <fieldset className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-5">
               <legend className="text-2xl text-[#17324D] dark:text-[#F4F4F0] font-bold mb-4">
                 Send an Enquiry
               </legend>

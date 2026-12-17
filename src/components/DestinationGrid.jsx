@@ -36,7 +36,7 @@ function DestinationGrid({ onEnquire }) {
           <h2 className="text-3xl font-bold text-[#17324D] dark:text-[#F4F4F0] text-center">
             Destinations
           </h2>
-          <p className="text-center text-xl text-black dark:text-[#F4F4F0]  mb-4">
+          <p className="text-center text-lg text-black dark:text-[#F4F4F0] mb-4">
             Discover popular attractions from around the globe
           </p>
           <input
